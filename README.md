@@ -120,6 +120,7 @@ Contributions to this repository are welcome! If you have a new solution to a pr
 | [1878-check-if-array-is-sorted-and-rotated](https://github.com/Strikezor/Leetcode-Solutions/tree/master/1878-check-if-array-is-sorted-and-rotated) |
 | [1895-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/Strikezor/Leetcode-Solutions/tree/master/1895-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [1927-maximum-ascending-subarray-sum](https://github.com/Strikezor/Leetcode-Solutions/tree/master/1927-maximum-ascending-subarray-sum) |
+| [1929-concatenation-of-array](https://github.com/Strikezor/Leetcode-Solutions/tree/master/1929-concatenation-of-array) |
 | [2023-design-movie-rental-system](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2023-design-movie-rental-system) |
 | [2107-find-unique-binary-string](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2107-find-unique-binary-string) |
 | [2145-grid-game](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2145-grid-game) |
@@ -400,6 +401,7 @@ Contributions to this repository are welcome! If you have a new solution to a pr
 |  |
 | ------- |
 | [1642-water-bottles](https://github.com/Strikezor/Leetcode-Solutions/tree/master/1642-water-bottles) |
+| [1929-concatenation-of-array](https://github.com/Strikezor/Leetcode-Solutions/tree/master/1929-concatenation-of-array) |
 | [2021-remove-all-occurrences-of-a-substring](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2021-remove-all-occurrences-of-a-substring) |
 | [2265-partition-array-according-to-given-pivot](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2265-partition-array-according-to-given-pivot) |
 | [2324-find-triangular-sum-of-an-array](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2324-find-triangular-sum-of-an-array) |
