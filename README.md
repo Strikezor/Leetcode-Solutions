@@ -86,6 +86,7 @@ Contributions to this repository are welcome! If you have a new solution to a pr
 ## Array
 |  |
 | ------- |
+| [0041-first-missing-positive](https://github.com/Strikezor/Leetcode-Solutions/tree/master/0041-first-missing-positive) |
 | [0120-triangle](https://github.com/Strikezor/Leetcode-Solutions/tree/master/0120-triangle) |
 | [0135-candy](https://github.com/Strikezor/Leetcode-Solutions/tree/master/0135-candy) |
 | [0407-trapping-rain-water-ii](https://github.com/Strikezor/Leetcode-Solutions/tree/master/0407-trapping-rain-water-ii) |
@@ -242,6 +243,7 @@ Contributions to this repository are welcome! If you have a new solution to a pr
 | ------- |
 | [0012-integer-to-roman](https://github.com/Strikezor/Leetcode-Solutions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Strikezor/Leetcode-Solutions/tree/master/0013-roman-to-integer) |
+| [0041-first-missing-positive](https://github.com/Strikezor/Leetcode-Solutions/tree/master/0041-first-missing-positive) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Strikezor/Leetcode-Solutions/tree/master/0166-fraction-to-recurring-decimal) |
 | [0645-set-mismatch](https://github.com/Strikezor/Leetcode-Solutions/tree/master/0645-set-mismatch) |
 | [0905-length-of-longest-fibonacci-subsequence](https://github.com/Strikezor/Leetcode-Solutions/tree/master/0905-length-of-longest-fibonacci-subsequence) |
