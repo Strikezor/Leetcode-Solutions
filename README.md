@@ -211,6 +211,7 @@ Contributions to this repository are welcome! If you have a new solution to a pr
 | [3447-clear-digits](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3447-clear-digits) |
 | [3455-minimum-length-of-string-after-operations](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3455-minimum-length-of-string-after-operations) |
 | [3462-vowels-game-in-a-string](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3462-vowels-game-in-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3797-design-spreadsheet](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3797-design-spreadsheet) |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3872-find-most-frequent-vowel-and-consonant) |
 ## Prefix Sum
@@ -324,6 +325,7 @@ Contributions to this repository are welcome! If you have a new solution to a pr
 | [2307-replace-non-coprime-numbers-in-array](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2307-replace-non-coprime-numbers-in-array) |
 | [2456-construct-smallest-number-from-di-string](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2456-construct-smallest-number-from-di-string) |
 | [3447-clear-digits](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3447-clear-digits) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Brainteaser
 |  |
 | ------- |
@@ -399,6 +401,7 @@ Contributions to this repository are welcome! If you have a new solution to a pr
 | [3336-water-bottles-ii](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3336-water-bottles-ii) |
 | [3434-find-the-number-of-distinct-colors-among-the-balls](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3434-find-the-number-of-distinct-colors-among-the-balls) |
 | [3447-clear-digits](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3447-clear-digits) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3794-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3794-find-the-minimum-amount-of-time-to-brew-potions) |
 ## Design
 |  |
