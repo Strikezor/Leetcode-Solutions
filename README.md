@@ -214,6 +214,7 @@ Contributions to this repository are welcome! If you have a new solution to a pr
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3797-design-spreadsheet](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3797-design-spreadsheet) |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3872-find-most-frequent-vowel-and-consonant) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -460,6 +461,7 @@ Contributions to this repository are welcome! If you have a new solution to a pr
 | [2551-apply-operations-to-an-array](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2551-apply-operations-to-an-array) |
 | [2707-merge-two-2d-arrays-by-summing-values](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2707-merge-two-2d-arrays-by-summing-values) |
 | [3437-maximum-total-damage-with-spell-casting](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3437-maximum-total-damage-with-spell-casting) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Game Theory
 |  |
 | ------- |
