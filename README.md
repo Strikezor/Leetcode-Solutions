@@ -93,6 +93,7 @@ Contributions to this repository are welcome! If you have a new solution to a pr
 | [0485-max-consecutive-ones](https://github.com/Strikezor/Leetcode-Solutions/tree/master/0485-max-consecutive-ones) |
 | [0494-target-sum](https://github.com/Strikezor/Leetcode-Solutions/tree/master/0494-target-sum) |
 | [0611-valid-triangle-number](https://github.com/Strikezor/Leetcode-Solutions/tree/master/0611-valid-triangle-number) |
+| [0645-set-mismatch](https://github.com/Strikezor/Leetcode-Solutions/tree/master/0645-set-mismatch) |
 | [0794-swim-in-rising-water](https://github.com/Strikezor/Leetcode-Solutions/tree/master/0794-swim-in-rising-water) |
 | [0830-largest-triangle-area](https://github.com/Strikezor/Leetcode-Solutions/tree/master/0830-largest-triangle-area) |
 | [0854-making-a-large-island](https://github.com/Strikezor/Leetcode-Solutions/tree/master/0854-making-a-large-island) |
@@ -242,6 +243,7 @@ Contributions to this repository are welcome! If you have a new solution to a pr
 | [0012-integer-to-roman](https://github.com/Strikezor/Leetcode-Solutions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Strikezor/Leetcode-Solutions/tree/master/0013-roman-to-integer) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Strikezor/Leetcode-Solutions/tree/master/0166-fraction-to-recurring-decimal) |
+| [0645-set-mismatch](https://github.com/Strikezor/Leetcode-Solutions/tree/master/0645-set-mismatch) |
 | [0905-length-of-longest-fibonacci-subsequence](https://github.com/Strikezor/Leetcode-Solutions/tree/master/0905-length-of-longest-fibonacci-subsequence) |
 | [0925-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/Strikezor/Leetcode-Solutions/tree/master/0925-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0952-word-subsets](https://github.com/Strikezor/Leetcode-Solutions/tree/master/0952-word-subsets) |
@@ -277,6 +279,7 @@ Contributions to this repository are welcome! If you have a new solution to a pr
 ## Bit Manipulation
 |  |
 | ------- |
+| [0645-set-mismatch](https://github.com/Strikezor/Leetcode-Solutions/tree/master/0645-set-mismatch) |
 | [2059-unique-length-3-palindromic-subsequences](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2059-unique-length-3-palindromic-subsequences) |
 | [2509-minimize-xor](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2509-minimize-xor) |
 | [2533-bitwise-xor-of-all-pairings](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2533-bitwise-xor-of-all-pairings) |
@@ -391,6 +394,7 @@ Contributions to this repository are welcome! If you have a new solution to a pr
 |  |
 | ------- |
 | [0611-valid-triangle-number](https://github.com/Strikezor/Leetcode-Solutions/tree/master/0611-valid-triangle-number) |
+| [0645-set-mismatch](https://github.com/Strikezor/Leetcode-Solutions/tree/master/0645-set-mismatch) |
 | [1018-largest-perimeter-triangle](https://github.com/Strikezor/Leetcode-Solutions/tree/master/1018-largest-perimeter-triangle) |
 | [1202-smallest-string-with-swaps](https://github.com/Strikezor/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1353-find-resultant-array-after-removing-anagrams](https://github.com/Strikezor/Leetcode-Solutions/tree/master/1353-find-resultant-array-after-removing-anagrams) |
