@@ -173,6 +173,7 @@ Contributions to this repository are welcome! If you have a new solution to a pr
 | [1170-shortest-common-supersequence](https://github.com/Strikezor/Leetcode-Solutions/tree/master/1170-shortest-common-supersequence) |
 | [1631-number-of-sub-arrays-with-odd-sum](https://github.com/Strikezor/Leetcode-Solutions/tree/master/1631-number-of-sub-arrays-with-odd-sum) |
 | [1849-maximum-absolute-sum-of-any-subarray](https://github.com/Strikezor/Leetcode-Solutions/tree/master/1849-maximum-absolute-sum-of-any-subarray) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2562-count-ways-to-build-good-strings](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2562-count-ways-to-build-good-strings) |
 | [3437-maximum-total-damage-with-spell-casting](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3437-maximum-total-damage-with-spell-casting) |
 | [3851-find-sum-of-array-product-of-magical-sequences](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3851-find-sum-of-array-product-of-magical-sequences) |
@@ -208,6 +209,7 @@ Contributions to this repository are welcome! If you have a new solution to a pr
 | [1915-check-if-one-string-swap-can-make-strings-equal](https://github.com/Strikezor/Leetcode-Solutions/tree/master/1915-check-if-one-string-swap-can-make-strings-equal) |
 | [2021-remove-all-occurrences-of-a-substring](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2021-remove-all-occurrences-of-a-substring) |
 | [2059-unique-length-3-palindromic-subsequences](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2059-unique-length-3-palindromic-subsequences) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2107-find-unique-binary-string](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2107-find-unique-binary-string) |
 | [2221-check-if-a-parentheses-string-can-be-valid](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2221-check-if-a-parentheses-string-can-be-valid) |
 | [2292-counting-words-with-a-given-prefix](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2292-counting-words-with-a-given-prefix) |
@@ -314,6 +316,7 @@ Contributions to this repository are welcome! If you have a new solution to a pr
 | [1502-construct-k-palindrome-strings](https://github.com/Strikezor/Leetcode-Solutions/tree/master/1502-construct-k-palindrome-strings) |
 | [1612-avoid-flood-in-the-city](https://github.com/Strikezor/Leetcode-Solutions/tree/master/1612-avoid-flood-in-the-city) |
 | [1834-minimum-number-of-people-to-teach](https://github.com/Strikezor/Leetcode-Solutions/tree/master/1834-minimum-number-of-people-to-teach) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2221-check-if-a-parentheses-string-can-be-valid](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2221-check-if-a-parentheses-string-can-be-valid) |
 | [2456-construct-smallest-number-from-di-string](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2456-construct-smallest-number-from-di-string) |
 | [2509-minimize-xor](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2509-minimize-xor) |
