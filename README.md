@@ -128,6 +128,7 @@ Contributions to this repository are welcome! If you have a new solution to a pr
 | [2023-design-movie-rental-system](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2023-design-movie-rental-system) |
 | [2107-find-unique-binary-string](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2107-find-unique-binary-string) |
 | [2145-grid-game](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2145-grid-game) |
+| [2256-minimum-average-difference](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2256-minimum-average-difference) |
 | [2265-partition-array-according-to-given-pivot](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2265-partition-array-according-to-given-pivot) |
 | [2292-counting-words-with-a-given-prefix](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2292-counting-words-with-a-given-prefix) |
 | [2307-replace-non-coprime-numbers-in-array](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2307-replace-non-coprime-numbers-in-array) |
@@ -235,6 +236,7 @@ Contributions to this repository are welcome! If you have a new solution to a pr
 | [1895-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/Strikezor/Leetcode-Solutions/tree/master/1895-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [2059-unique-length-3-palindromic-subsequences](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2059-unique-length-3-palindromic-subsequences) |
 | [2145-grid-game](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2145-grid-game) |
+| [2256-minimum-average-difference](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2256-minimum-average-difference) |
 | [2358-number-of-ways-to-split-array](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2358-number-of-ways-to-split-array) |
 | [2465-shifting-letters-ii](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2465-shifting-letters-ii) |
 | [2691-count-vowel-strings-in-ranges](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2691-count-vowel-strings-in-ranges) |
