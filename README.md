@@ -131,6 +131,7 @@ Contributions to this repository are welcome! If you have a new solution to a pr
 | [2256-minimum-average-difference](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2256-minimum-average-difference) |
 | [2265-partition-array-according-to-given-pivot](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2265-partition-array-according-to-given-pivot) |
 | [2292-counting-words-with-a-given-prefix](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2292-counting-words-with-a-given-prefix) |
+| [2295-replace-elements-in-an-array](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2307-replace-non-coprime-numbers-in-array](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2307-replace-non-coprime-numbers-in-array) |
 | [2324-find-triangular-sum-of-an-array](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2324-find-triangular-sum-of-an-array) |
 | [2358-number-of-ways-to-split-array](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2358-number-of-ways-to-split-array) |
@@ -267,6 +268,7 @@ Contributions to this repository are welcome! If you have a new solution to a pr
 | [2023-design-movie-rental-system](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2023-design-movie-rental-system) |
 | [2059-unique-length-3-palindromic-subsequences](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2059-unique-length-3-palindromic-subsequences) |
 | [2107-find-unique-binary-string](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2107-find-unique-binary-string) |
+| [2295-replace-elements-in-an-array](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2429-design-a-food-rating-system](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2429-design-a-food-rating-system) |
 | [2434-design-a-number-container-system](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2434-design-a-number-container-system) |
 | [2448-count-number-of-bad-pairs](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2448-count-number-of-bad-pairs) |
@@ -417,6 +419,7 @@ Contributions to this repository are welcome! If you have a new solution to a pr
 | [1929-concatenation-of-array](https://github.com/Strikezor/Leetcode-Solutions/tree/master/1929-concatenation-of-array) |
 | [2021-remove-all-occurrences-of-a-substring](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2021-remove-all-occurrences-of-a-substring) |
 | [2265-partition-array-according-to-given-pivot](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2265-partition-array-according-to-given-pivot) |
+| [2295-replace-elements-in-an-array](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2324-find-triangular-sum-of-an-array](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2324-find-triangular-sum-of-an-array) |
 | [2551-apply-operations-to-an-array](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2551-apply-operations-to-an-array) |
 | [3332-minimum-operations-to-exceed-threshold-value-ii](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3332-minimum-operations-to-exceed-threshold-value-ii) |
