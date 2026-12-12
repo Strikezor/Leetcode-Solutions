@@ -159,6 +159,7 @@ Contributions to this repository are welcome! If you have a new solution to a pr
 | [3437-maximum-total-damage-with-spell-casting](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3437-maximum-total-damage-with-spell-casting) |
 | [3612-adjacent-increasing-subarrays-detection-i](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3612-adjacent-increasing-subarrays-detection-i) |
 | [3619-adjacent-increasing-subarrays-detection-ii](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3619-adjacent-increasing-subarrays-detection-ii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3794-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3794-find-the-minimum-amount-of-time-to-brew-potions) |
 | [3797-design-spreadsheet](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3797-design-spreadsheet) |
 | [3827-implement-router](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3827-implement-router) |
@@ -326,6 +327,7 @@ Contributions to this repository are welcome! If you have a new solution to a pr
 | [2456-construct-smallest-number-from-di-string](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2456-construct-smallest-number-from-di-string) |
 | [2509-minimize-xor](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2509-minimize-xor) |
 | [2661-smallest-missing-non-negative-integer-after-operations](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2661-smallest-missing-non-negative-integer-after-operations) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Counting
 |  |
 | ------- |
@@ -413,6 +415,7 @@ Contributions to this repository are welcome! If you have a new solution to a pr
 | [2887-sort-vowels-in-a-string](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2887-sort-vowels-in-a-string) |
 | [3219-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3219-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3437-maximum-total-damage-with-spell-casting](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3437-maximum-total-damage-with-spell-casting) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Simulation
 |  |
 | ------- |
@@ -467,6 +470,7 @@ Contributions to this repository are welcome! If you have a new solution to a pr
 | [2802-find-the-punishment-number-of-an-integer](https://github.com/Strikezor/Leetcode-Solutions/tree/master/2802-find-the-punishment-number-of-an-integer) |
 | [3336-water-bottles-ii](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3336-water-bottles-ii) |
 | [3462-vowels-game-in-a-string](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3462-vowels-game-in-a-string) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3851-find-sum-of-array-product-of-magical-sequences](https://github.com/Strikezor/Leetcode-Solutions/tree/master/3851-find-sum-of-array-product-of-magical-sequences) |
 ## Data Stream
 |  |
